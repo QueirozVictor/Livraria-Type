@@ -1,0 +1,10 @@
+
+
+.lida{
+    color: grey;
+    font-weight: bold;
+}
+
+input[type="checkbox"]{
+    accent-color: blue;
+}
